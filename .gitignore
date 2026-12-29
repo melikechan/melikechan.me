@@ -1,0 +1,41 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# turbo
+.turbo
+
+# build outputs
+.next/
+out/
+dist/
+build/
+
+# misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env
+.env.local
+.env.*.local
+.env.test
+.env.development
+
+# vercel
+.vercel
+
+# auto-generated
+next-env.d.ts
+
+# lock files from other package managers (pnpm is canonical)
+package-lock.json
+yarn.lock

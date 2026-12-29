@@ -1,0 +1,33 @@
+{
+  "name": "@melikechan/site",
+  "version": "1.2.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port $(node -p \"require('../../zones.json')['site'].port\")",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@icons-pack/react-simple-icons": "catalog:ui",
+    "@melikechan/ui": "workspace:*",
+    "@t3-oss/env-nextjs": "catalog:validation",
+    "katex": "catalog:mdx",
+    "next": "catalog:framework",
+    "next-themes": "catalog:ui",
+    "react": "catalog:framework",
+    "react-dom": "catalog:framework",
+    "zod": "catalog:validation"
+  },
+  "devDependencies": {
+    "@melikechan/config-tailwind": "workspace:*",
+    "@melikechan/config-tsconfig": "workspace:*",
+    "@svgr/webpack": "catalog:tooling",
+    "@types/katex": "catalog:typescript",
+    "@types/node": "catalog:typescript",
+    "@types/react": "catalog:typescript",
+    "@types/react-dom": "catalog:typescript",
+    "typescript": "catalog:typescript"
+  }
+}

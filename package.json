@@ -1,0 +1,16 @@
+{
+  "name": "melikechan-monorepo",
+  "private": true,
+  "packageManager": "pnpm@12.31.0",
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck"
+  },
+  "devDependencies": {
+    "eslint": "catalog:tooling",
+    "eslint-config-next": "catalog:tooling",
+    "turbo": "catalog:tooling"
+  }
+}
