@@ -15,7 +15,7 @@ export const siteConfig = {
   description: "melikechan's personal website.",
   quote: (
     <>
-      In a world full of <em>surveillance</em>, there is no space.
+      Just a <em>computer science</em> student interested in robotics, psychology, sociology, and art.
     </>
   ),
   links: {
@@ -43,7 +43,7 @@ export const siteConfig = {
       href: "https://github.com/ubilo-platform/judger",
     },
     {
-      title: "Testcase Generator",
+      title: "Testcase Generator (WIP)",
       description:
         "A testcase generator that takes JSON input and generates testcases.",
       href: "https://github.com/melikechan/object-to-tc",
