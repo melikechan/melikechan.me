@@ -15,7 +15,8 @@ export const siteConfig = {
   description: "melikechan's personal website.",
   quote: (
     <>
-      Just a <em>computer science</em> student interested in robotics, psychology, sociology, and art.
+      Just a <em>computer science</em> student interested in software systems,
+      robotics, psychology, sociology, and art.
     </>
   ),
   links: {
